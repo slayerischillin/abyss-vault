@@ -1,0 +1,24 @@
+# Abyss Vault
+
+A galaxy-style skill tree for your references, prompts and annotations. By **slayer**.
+
+At the center sits **Memory**, a ringed planet. Around it are four sections (**Builds**, **UI**, **Systems** and **Extra details**), and each one splits into **Images** and **Annotations**. Every reference or note you add becomes a star.
+
+## Download
+
+Get **Abyss-Vault-Setup.exe** from the [latest release](https://github.com/slayerischillin/abyss-vault/releases/latest) and run it.
+
+> Windows may say "Windows protected your PC" because the app isn't code-signed. Click **More info**, then **Run anyway**.
+
+There's also a portable version that runs without installing.
+
+## Use
+
+- **Add** (top bar) or press **N** to add a reference, prompt or annotation
+- Drag images in, or paste a screenshot, anywhere
+- Fly around: **WASD** to move, **Q/E** down/up, **Shift** to go fast, drag to look
+- **1-4** jumps to a section, **0** goes back to Memory, **Ctrl K** searches
+- The **gear** opens settings: connection, vault folder, glow, orbit and labels
+- **Connect** (top bar) links the vault to your desktop assistant app in one click
+
+Your vault is a plain folder in `Documents\Abyss Vault Data`, and you can move it from Settings.
