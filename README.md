@@ -27,6 +27,12 @@ Your vault is a plain folder in `Documents\Abyss Vault Data`, and you can move i
 
 Paste or drop an image address, a video address or a page link, and it is saved in your vault. Pages without a preview are saved as a picture.
 
+## Projects
+
+Every reference belongs to a project, like a game or an app. Pick one on the left and the galaxy shows only that project. Each project has a style note. Before your AI designs something, it compares the styles of all your projects and asks you which one to use.
+
+Your AI only saves the references you send. It does not add its own notes.
+
 ## Workflow
 
 The **Workflow** section holds the rules your AI follows on every build. It starts with a set of clean workspace rules for Roblox games. Edit them, or remove them if you do not want them.
