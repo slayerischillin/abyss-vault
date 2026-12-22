@@ -2,7 +2,7 @@
 
 A galaxy-style skill tree for your references, prompts and annotations. By **slayer**.
 
-At the center sits **Memory**, a ringed planet. Around it are six sections (**Builds**, **UI**, **Systems**, **Animation**, **Models** and **Extra details**), and each one splits into **Images** and **Annotations**. Every reference or note you add becomes a star.
+At the center sits **Memory**, a ringed planet. Around it are seven sections (**Builds**, **UI**, **Systems**, **Animation**, **Models**, **Workflow** and **Extra details**), and each one splits into **Images** and **Annotations**. Every reference or note you add becomes a star.
 
 ## Download
 
@@ -17,8 +17,16 @@ There's also a portable version that runs without installing.
 - **Add** (top bar) or press **N** to add a reference, prompt or annotation
 - Drag images in, or paste a screenshot, anywhere
 - Fly around: **WASD** to move, **Q/E** down/up, **Shift** to go fast, drag to look
-- **1-6** jumps to a section, **0** goes back to Memory, **Ctrl K** searches
+- **1-7** jumps to a section, **0** goes back to Memory, **Ctrl K** searches
 - The **gear** opens settings: connection, vault folder, glow, orbit and labels
 - **Connect** (top bar) links the vault to your desktop assistant app in one click
 
 Your vault is a plain folder in `Documents\Abyss Vault Data`, and you can move it from Settings.
+
+## Add from a link
+
+Paste or drop an image address, a video address or a page link, and it is saved in your vault. Pages without a preview are saved as a picture.
+
+## Workflow
+
+The **Workflow** section holds the rules your AI follows on every build. It starts with a set of clean workspace rules for Roblox games. Edit them, or remove them if you do not want them.
